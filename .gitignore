@@ -1,0 +1,43 @@
+# Compiled objects and executables
+*.o
+*.a
+*.so
+*.exe
+*.out
+minishell
+test_readcmd
+
+# Build artifacts
+build/
+dist/
+*.dSYM/
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-*
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Dependencies
+lib/
+include/external/
+
+# Test outputs
+test_output/
+coverage/
+*.gcov
+*.gcda
+*.gcno
+
+# OS specific
+Thumbs.db
+.DS_Store
